@@ -1,0 +1,22 @@
+/* External CSS: gaya utama halaman, disimpan di file terpisah (style.css) */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 820px;
+  margin: 35px auto;
+  padding: 0 18px;
+  color: #3a2a1a;
+  background: #fff8ee;
+  line-height: 1.6;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ecd3ae;
+  padding: 22px;
+  border-radius: 14px;
+}
+
+.explain {
+  color: #8a4a00;
+  font-weight: 600;
+}

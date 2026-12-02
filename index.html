@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metode CSS - Klub Fotografi Senja</title>
+
+  <!-- 1) EXTERNAL CSS: memanggil file style.css (harus satu folder) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 2) INTERNAL CSS: ditulis di dalam <style> pada <head> -->
+  <style>
+    .internal { color: #1f6f8b; font-style: italic; }
+  </style>
+</head>
+<body>
+
+  <h1>Praktik Tiga Metode CSS</h1>
+
+  <main class="card">
+
+    <!-- 3) INLINE CSS: ditulis langsung di atribut style pada satu elemen -->
+    <p style="color: #b23838; font-weight: bold;">Tulisan merah ini memakai inline CSS.</p>
+
+    <p class="internal">Tulisan ini memakai internal CSS pada elemen style di head.</p>
+
+    <p class="explain">Warna, font, background, dan kartu halaman memakai external CSS.</p>
+
+    <!-- Demo cascade: dua aturan bentrok, yang ditulis belakangan menang -->
+    <p class="explain internal">Paragraf ini kena dua aturan sekaligus (explain dan internal).</p>
+
+  </main>
+
+</body>
+</html>
